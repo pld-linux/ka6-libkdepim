@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	5.94.0
 %define		qtver		5.15.2
 %define		kaname		libkdepim
 Summary:	libkdepim
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	22fdfdb2fd456d6ad4b1675a32248c1e
+# Source0-md5:	5e0469ff77c36c45b24a2dd0195a7a4a
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6DBus-devel
@@ -104,8 +104,8 @@ rm -rf $RPM_BUILD_ROOT
 
 %files -f %{kaname}_qt.lang
 %defattr(644,root,root,755)
-%{_libdir}/libKPim6Libkdepim.so.*.*
-%ghost %{_libdir}/libKPim6Libkdepim.so.6
+%{_libdir}/libKPim6Libkdepim.so.*.*.*
+%ghost %{_libdir}/libKPim6Libkdepim.so.6.9
 %{_libdir}/qt6/plugins/designer/kdepim6widgets.so
 %{_datadir}/dbus-1/interfaces/org.kde.addressbook.service.xml
 %{_datadir}/dbus-1/interfaces/org.kde.mailtransport.service.xml
